@@ -1,9 +1,12 @@
 {
- "versao": "0.1.91",
+ "versao": "0.1.93",
  "data": "2026-12-03",
- "link": "",
+ "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.93/LegendaLab-Setup-0.1.93.exe",
  "notas": [
-  "Legenda não aparece mais junto com o título",
-  "Painel de material de apoio mais simples"
- ]
+  "Novo pacote Cinema: 12 efeitos de trailer (impactos, braams, risers, reverses) que entram com mais frequência",
+  "Cada efeito sonoro fica numa pasta só, sem cópias repetidas",
+  "Corrigido o zoom que deixava o vídeo achatado com uma barra preta no topo do CapCut"
+ ],
+ "sha256": "95273a7923ad90d82560011dd7e00a9f6aac22187265cab2b81d10fa62296037",
+ "assinatura": "ff50f0947bbf8d0126f6d3ecaedfe984fc8bbf0ac71dba9e8a05be462fbff0f57cdb15189e1d55c00decf3e5a875762b627a7ebc90a5f4ed7e449c7f1462ef06"
 }
