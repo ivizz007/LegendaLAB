@@ -1,8 +1,9 @@
 {
- "versao": "0.1.90",
- "data": "2026-12-02",
+ "versao": "0.1.91",
+ "data": "2026-12-03",
  "link": "",
  "notas": [
-  "Aviso de versão nova ligado"
+  "Legenda não aparece mais junto com o título",
+  "Painel de material de apoio mais simples"
  ]
 }
