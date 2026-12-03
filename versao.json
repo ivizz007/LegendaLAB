@@ -1,11 +1,10 @@
 {
- "versao": "0.1.95",
+ "versao": "0.1.96",
  "data": "2026-12-03",
- "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.95/LegendaLab-Setup-0.1.95.exe",
+ "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.96/LegendaLab-Setup-0.1.96.exe",
  "notas": [
-  "Prévia das legendas corrigida: as frases não passam mais por cima do botão Gerar",
-  "Manual atualizado: agora explica passo a passo como usar legenda e título juntos"
+  "Logo novo do LegendaLab na janela, no ícone e no manual."
  ],
- "sha256": "92000362082a311ca19f65f3fb3a11a10fac922369ef91103c8e12ef3fd27eb7",
- "assinatura": "21a68472bcc082f361af4ae2015c22b802c9a7ef02409d8c6acad8684a7da232b901d481664aa5b1c7215c1a9d89fd909a6162f973949a16e7cccd787450fe08"
+ "sha256": "5f0e4060fe6827fad851a13c5ac5bba2b8cb5dcceee93fac08d427ba7d041293",
+ "assinatura": "c5015b7de64e097733f76cb91a8568b46ae10f8070bf549ff2f62e6b00b195ba07d31c2692b6c4d73fc9437b2e41516a9914c7b8a595227629c64d8320478100"
 }
