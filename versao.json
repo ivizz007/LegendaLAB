@@ -1,10 +1,12 @@
 {
- "versao": "0.1.96",
+ "versao": "0.1.97",
  "data": "2026-12-03",
- "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.96/LegendaLab-Setup-0.1.96.exe",
+ "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.97/LegendaLab-Setup-0.1.97.exe",
  "notas": [
-  "Logo novo do LegendaLab na janela, no ícone e no manual."
+  "Vídeos falados em inglês ou espanhol: escolha em Idioma do vídeo.",
+  "Barra com porcentagem ao carregar o vídeo e a prévia.",
+  "Correções: a prévia some ao tirar o vídeo; botão Tendências escondido."
  ],
- "sha256": "5f0e4060fe6827fad851a13c5ac5bba2b8cb5dcceee93fac08d427ba7d041293",
- "assinatura": "c5015b7de64e097733f76cb91a8568b46ae10f8070bf549ff2f62e6b00b195ba07d31c2692b6c4d73fc9437b2e41516a9914c7b8a595227629c64d8320478100"
+ "sha256": "cadc7a006e16d25bbbd0ebddbba0a0060dc48440722f5125aac2af826c7759dc",
+ "assinatura": "35108fd4d5dfd8bad691966ae772a595fe1c0f5517576ea69a1fd63c87307e31b463110a357f546811d8497e3b76b5b8d40a714a8e8b7a31ebc99c45a1397e09"
 }
