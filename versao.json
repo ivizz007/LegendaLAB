@@ -1,22 +1,22 @@
 {
- "versao": "0.1.100",
+ "versao": "0.1.101",
  "data": "2026-12-04",
- "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.100/LegendaLab-Setup-0.1.100.exe",
+ "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.101/LegendaLab-Setup-0.1.101.exe",
  "notas": [
-  "Efeitos sonoros só nos momentos-chave da fala, sem som em todo destaque",
-  "Nova opção Quantidade de sons: poucos, normal ou muitos",
-  "Manual atualizado"
+  "Texto atrás da pessoa: a palavra fica legível, mais acima da cabeça",
+  "Borda do cabelo mais firme no texto atrás",
+  "No projeto do CapCut, mãos e corpo não aparecem mais dobrados no texto atrás"
  ],
  "notas_en": [
-  "Sound effects only at the key moments of the speech, not on every highlight",
-  "New Number of sounds option: few, normal or many",
-  "Manual updated"
+  "Text behind the person: the word stays readable, higher above the head",
+  "Sharper hair edge in text behind the person",
+  "In the CapCut project, hands and body no longer look doubled in text behind the person"
  ],
  "notas_es": [
-  "Efectos de sonido solo en los momentos clave del habla, no en cada destacado",
-  "Nueva opción Cantidad de sonidos: pocos, normal o muchos",
-  "Manual actualizado"
+  "Texto detrás de la persona: la palabra se lee bien, más arriba de la cabeza",
+  "Borde del cabello más firme en el texto detrás",
+  "En el proyecto de CapCut, las manos y el cuerpo ya no aparecen duplicados en el texto detrás"
  ],
- "sha256": "3aaf56470382b439ba1c95ec2b6b07b846f8e6ebc13f87727079a58722a27764",
- "assinatura": "d3443fb9f2b0295f9731314a9eeb83284e16444aea9d3324667a17ab7f197feb7774a884c74e051b1ac5ad5d309f86f207a01c92ed8b59bf98ce6c28a43d480f"
+ "sha256": "52291318c31e11ecc0c06889be38663341853f903947d541c45fe8aa7fa72e2b",
+ "assinatura": "83238b277855bd02b9f3afef122a13fb38073b2057a75fda59b63cc78e8e4f9f48aa12077e455021042766f41e3725d65b51d900aa6ad878fe4e506c61c8b00f"
 }
