@@ -1,12 +1,25 @@
 {
- "versao": "0.1.98",
- "data": "2026-12-03",
- "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.98/LegendaLab-Setup-0.1.98.exe",
+ "versao": "0.1.99",
+ "data": "2026-12-04",
+ "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.99/LegendaLab-Setup-0.1.99.exe",
  "notas": [
-  "A tela agora fala inglês e espanhol: escolha PT, EN ou ES no topo",
-  "Na primeira vez, o idioma vem do Windows",
-  "Instalador também em inglês e espanhol"
+  "As notas de cada versão nova aparecem no idioma da tela",
+  "Termos de uso e manual em inglês e espanhol",
+  "Títulos prontos, categorias de som e importador de sons traduzidos",
+  "Abas do Ajustes cabem na tela em espanhol"
  ],
- "sha256": "c28bb89813ca9118698901f393386d2b609bc531e5640011e3b42a4c9da5dd2c",
- "assinatura": "473438535d9c64414982f2f698b6f8d625ff10f160a6e076e2bd2042afe6677c1bb105e5efaa284fcac35c18354a94d719af06e5e580f13a99bc79f1c24b1f01"
+ "notas_en": [
+  "Release notes now show in the screen language",
+  "Terms of use and manual in English and Spanish",
+  "Ready-made titles, sound categories and the sound importer translated",
+  "Settings tabs fit on screen in Spanish"
+ ],
+ "notas_es": [
+  "Las notas de cada versión nueva aparecen en el idioma de la pantalla",
+  "Términos de uso y manual en inglés y español",
+  "Títulos listos, categorías de sonido e importador de sonidos traducidos",
+  "Las pestañas de Ajustes caben en la pantalla en español"
+ ],
+ "sha256": "b893b0d5bcde20fec018ef5c545f725be1afa960ee65b6aa5a660fdacb246ded",
+ "assinatura": "72ebe30b56c60fc20a7caa087218df23624e86c807afc8905057e067f8d406cfa04e3f71ab42ffe6debadb12e5e40603153635e6b909f790b0e52f9ae948270e"
 }
