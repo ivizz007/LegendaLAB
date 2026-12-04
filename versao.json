@@ -1,12 +1,12 @@
 {
- "versao": "0.1.97",
+ "versao": "0.1.98",
  "data": "2026-12-03",
- "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.97/LegendaLab-Setup-0.1.97.exe",
+ "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.98/LegendaLab-Setup-0.1.98.exe",
  "notas": [
-  "Vídeos falados em inglês ou espanhol: escolha em Idioma do vídeo.",
-  "Barra com porcentagem ao carregar o vídeo e a prévia.",
-  "Correções: a prévia some ao tirar o vídeo; botão Tendências escondido."
+  "A tela agora fala inglês e espanhol: escolha PT, EN ou ES no topo",
+  "Na primeira vez, o idioma vem do Windows",
+  "Instalador também em inglês e espanhol"
  ],
- "sha256": "cadc7a006e16d25bbbd0ebddbba0a0060dc48440722f5125aac2af826c7759dc",
- "assinatura": "35108fd4d5dfd8bad691966ae772a595fe1c0f5517576ea69a1fd63c87307e31b463110a357f546811d8497e3b76b5b8d40a714a8e8b7a31ebc99c45a1397e09"
+ "sha256": "c28bb89813ca9118698901f393386d2b609bc531e5640011e3b42a4c9da5dd2c",
+ "assinatura": "473438535d9c64414982f2f698b6f8d625ff10f160a6e076e2bd2042afe6677c1bb105e5efaa284fcac35c18354a94d719af06e5e580f13a99bc79f1c24b1f01"
 }
