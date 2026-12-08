@@ -1,19 +1,19 @@
 {
- "versao": "0.1.103",
- "data": "2026-12-05",
- "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.103/LegendaLab-Setup-0.1.103.exe",
+ "versao": "0.1.104",
+ "data": "2026-12-07",
+ "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.104/LegendaLab-Setup-0.1.104.exe",
  "notas": [
-  "Manual novo: quanto tempo leva para gerar um vídeo em cada tipo de computador",
-  "Textos mais claros sobre a velocidade da transcrição"
+  "O corte de pausas espera a voz acabar: não come mais o fim das palavras",
+  "Nova opção Cortar pausas: desligue para manter o ritmo original do vídeo"
  ],
  "notas_en": [
-  "New manual: how long a video takes on each type of computer",
-  "Clearer texts about transcription speed"
+  "Pause cutting waits for the voice to end: it no longer clips the end of words",
+  "New Cut pauses option: turn it off to keep the video's original pace"
  ],
  "notas_es": [
-  "Manual nuevo: cuánto tarda en generarse un video en cada tipo de computadora",
-  "Textos más claros sobre la velocidad de la transcripción"
+  "El corte de pausas espera a que termine la voz: ya no se come el final de las palabras",
+  "Nueva opción Cortar pausas: apágala para mantener el ritmo original del video"
  ],
- "sha256": "26d60f3c1e5f2cf0552a7ced1725cb3f682eedc88d5d996896dd1344209be8d8",
- "assinatura": "a8338146015afefdc25f50e385e45013f6428f17738e985d9fd5c9bbe98165732e731f8d2f8569b56e87f46047fff0b8df356dab7774958e5e784084b6747809"
+ "sha256": "11eec3dd344cb951da185b5901888ab51811fbdf3b1ed22057c0ba755162917a",
+ "assinatura": "25b0d503c0afdd04ccf7f0a5c2c726b7ada0abcf51b9dc6d3b7d5846d22cf30fa8682199745af05b92452cc8a4e44eeb62152e27cc70be023bede20dec9e5f0d"
 }
