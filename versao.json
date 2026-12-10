@@ -1,19 +1,28 @@
 {
- "versao": "0.1.104",
- "data": "2026-12-07",
- "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.104/LegendaLab-Setup-0.1.104.exe",
+ "versao": "0.1.105",
+ "data": "2026-12-10",
+ "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.105/LegendaLab-Setup-0.1.105.exe",
  "notas": [
-  "O corte de pausas espera a voz acabar: não come mais o fim das palavras",
-  "Nova opção Cortar pausas: desligue para manter o ritmo original do vídeo"
+  "Efeitos sonoros mais discretos: o som combina com a palavra destacada e não entra mais depois de um \"não\"",
+  "A voz sai no volume das redes (Instagram e TikTok), no vídeo pronto e no projeto do CapCut",
+  "Texto atrás da pessoa sempre legível: sobe quando a pessoa esconderia uma letra",
+  "A legenda não perde mais palavras curtas como o \"não\"",
+  "Títulos repetidos retirados da lista"
  ],
  "notas_en": [
-  "Pause cutting waits for the voice to end: it no longer clips the end of words",
-  "New Cut pauses option: turn it off to keep the video's original pace"
+  "Subtler sound effects: the sound matches the highlighted word and no longer plays after a \"not\"",
+  "The voice comes out at social media loudness (Instagram and TikTok), in the finished video and in the CapCut project",
+  "Text behind the person is always readable: it moves up when the person would hide a letter",
+  "Captions no longer drop short words like \"not\"",
+  "Repeated titles removed from the list"
  ],
  "notas_es": [
-  "El corte de pausas espera a que termine la voz: ya no se come el final de las palabras",
-  "Nueva opción Cortar pausas: apágala para mantener el ritmo original del video"
+  "Efectos de sonido más discretos: el sonido combina con la palabra destacada y ya no entra después de un \"no\"",
+  "La voz sale al volumen de las redes (Instagram y TikTok), en el video final y en el proyecto de CapCut",
+  "Texto detrás de la persona siempre legible: sube cuando la persona taparía una letra",
+  "El subtítulo ya no pierde palabras cortas como el \"no\"",
+  "Títulos repetidos retirados de la lista"
  ],
- "sha256": "11eec3dd344cb951da185b5901888ab51811fbdf3b1ed22057c0ba755162917a",
- "assinatura": "25b0d503c0afdd04ccf7f0a5c2c726b7ada0abcf51b9dc6d3b7d5846d22cf30fa8682199745af05b92452cc8a4e44eeb62152e27cc70be023bede20dec9e5f0d"
+ "sha256": "ffba776d13c77567101474128525060112652f9262563325b908d5deaf63ad85",
+ "assinatura": "0fa5c2c0a3188245ec5439e533f4de37f024bf6b3485f54ec54d05a93c41947d0990a2a7981852926dc76b69ce05c522261d07f42b504c3733f8f00e070b4a09"
 }
