@@ -1,28 +1,28 @@
 {
- "versao": "0.1.105",
- "data": "2026-12-10",
- "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.105/LegendaLab-Setup-0.1.105.exe",
+ "versao": "0.1.106",
+ "data": "2026-12-11",
+ "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.106/LegendaLab-Setup-0.1.106.exe",
  "notas": [
-  "Efeitos sonoros mais discretos: o som combina com a palavra destacada e não entra mais depois de um \"não\"",
-  "A voz sai no volume das redes (Instagram e TikTok), no vídeo pronto e no projeto do CapCut",
-  "Texto atrás da pessoa sempre legível: sobe quando a pessoa esconderia uma letra",
-  "A legenda não perde mais palavras curtas como o \"não\"",
-  "Títulos repetidos retirados da lista"
+  "No projeto do CapCut: tremor, clarão e outros efeitos do próprio CapCut nas palavras enfatizadas (em Zoom e Movimento)",
+  "Transição nos cortes de pausa e de erro, no lugar do corte seco",
+  "Animação de entrada no começo do vídeo",
+  "Vídeo deitado inteiro com o fundo desfocado, em vez de cortar as laterais",
+  "8 animações de entrada e 4 de loop novas para os textos"
  ],
  "notas_en": [
-  "Subtler sound effects: the sound matches the highlighted word and no longer plays after a \"not\"",
-  "The voice comes out at social media loudness (Instagram and TikTok), in the finished video and in the CapCut project",
-  "Text behind the person is always readable: it moves up when the person would hide a letter",
-  "Captions no longer drop short words like \"not\"",
-  "Repeated titles removed from the list"
+  "In the CapCut project: shake, flash and other CapCut effects on emphasized words (in Zoom and motion)",
+  "Transition on pause and mistake cuts, instead of a hard cut",
+  "Intro animation at the start of the video",
+  "Whole landscape video with a blurred background, instead of cropping the sides",
+  "8 new intro and 4 new loop animations for text"
  ],
  "notas_es": [
-  "Efectos de sonido más discretos: el sonido combina con la palabra destacada y ya no entra después de un \"no\"",
-  "La voz sale al volumen de las redes (Instagram y TikTok), en el video final y en el proyecto de CapCut",
-  "Texto detrás de la persona siempre legible: sube cuando la persona taparía una letra",
-  "El subtítulo ya no pierde palabras cortas como el \"no\"",
-  "Títulos repetidos retirados de la lista"
+  "En el proyecto de CapCut: temblor, destello y otros efectos del propio CapCut en las palabras enfatizadas (en Zoom y movimiento)",
+  "Transición en los cortes de pausas y errores, en lugar del corte seco",
+  "Animación de entrada al inicio del video",
+  "Video horizontal entero con el fondo desenfocado, en lugar de recortar los lados",
+  "8 animaciones de entrada y 4 de loop nuevas para los textos"
  ],
- "sha256": "ffba776d13c77567101474128525060112652f9262563325b908d5deaf63ad85",
- "assinatura": "0fa5c2c0a3188245ec5439e533f4de37f024bf6b3485f54ec54d05a93c41947d0990a2a7981852926dc76b69ce05c522261d07f42b504c3733f8f00e070b4a09"
+ "sha256": "f3eda302f56468072feac29886938143d9b9fd842ce2921ac6a18b9f1ccdf21c",
+ "assinatura": "1d000bcbaedb8d145949ecb2447ddcc39b8a1a62a3bf6cc02456300fe17a7ef5292eb0a2d460b9d5011970528e16a5f5b4c7b93ae95d8e8342744cbb64d6f406"
 }
