@@ -1,28 +1,19 @@
 {
- "versao": "0.1.106",
- "data": "2026-12-11",
- "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.106/LegendaLab-Setup-0.1.106.exe",
+ "versao": "0.1.107",
+ "data": "2026-12-12",
+ "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.107/LegendaLab-Setup-0.1.107.exe",
  "notas": [
-  "No projeto do CapCut: tremor, clarão e outros efeitos do próprio CapCut nas palavras enfatizadas (em Zoom e Movimento)",
-  "Transição nos cortes de pausa e de erro, no lugar do corte seco",
-  "Animação de entrada no começo do vídeo",
-  "Vídeo deitado inteiro com o fundo desfocado, em vez de cortar as laterais",
-  "8 animações de entrada e 4 de loop novas para os textos"
+  "Mais efeitos do próprio CapCut nas palavras enfatizadas, nas transições dos cortes e na entrada do vídeo",
+  "Novas entradas, saídas e loops para os textos"
  ],
  "notas_en": [
-  "In the CapCut project: shake, flash and other CapCut effects on emphasized words (in Zoom and motion)",
-  "Transition on pause and mistake cuts, instead of a hard cut",
-  "Intro animation at the start of the video",
-  "Whole landscape video with a blurred background, instead of cropping the sides",
-  "8 new intro and 4 new loop animations for text"
+  "More of CapCut's own effects on emphasized words, cut transitions and the video intro",
+  "New intros, outros and loops for the text"
  ],
  "notas_es": [
-  "En el proyecto de CapCut: temblor, destello y otros efectos del propio CapCut en las palabras enfatizadas (en Zoom y movimiento)",
-  "Transición en los cortes de pausas y errores, en lugar del corte seco",
-  "Animación de entrada al inicio del video",
-  "Video horizontal entero con el fondo desenfocado, en lugar de recortar los lados",
-  "8 animaciones de entrada y 4 de loop nuevas para los textos"
+  "Más efectos del propio CapCut en las palabras enfatizadas, las transiciones de los cortes y la entrada del video",
+  "Nuevas entradas, salidas y bucles para los textos"
  ],
- "sha256": "f3eda302f56468072feac29886938143d9b9fd842ce2921ac6a18b9f1ccdf21c",
- "assinatura": "1d000bcbaedb8d145949ecb2447ddcc39b8a1a62a3bf6cc02456300fe17a7ef5292eb0a2d460b9d5011970528e16a5f5b4c7b93ae95d8e8342744cbb64d6f406"
+ "sha256": "fd9398a7bbd0a24f1da8be530cd56cb54c83dd5f8712bd109372f9d30a4e76e2",
+ "assinatura": "5fdecb933f29c0189bd6efb4616f9f4d689b0741e62272302eed5fd365584032ef674c32da7545a43ba0fe16f561c4a188c592511c5fa83ed5ef15f6f4f80905"
 }
