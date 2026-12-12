@@ -1,19 +1,16 @@
 {
- "versao": "0.1.107",
+ "versao": "0.1.108",
  "data": "2026-12-12",
- "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.107/LegendaLab-Setup-0.1.107.exe",
+ "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.108/LegendaLab-Setup-0.1.108.exe",
  "notas": [
-  "Mais efeitos do próprio CapCut nas palavras enfatizadas, nas transições dos cortes e na entrada do vídeo",
-  "Novas entradas, saídas e loops para os textos"
+  "Manual atualizado com os novos efeitos, transições, entradas do vídeo e animações de texto"
  ],
  "notas_en": [
-  "More of CapCut's own effects on emphasized words, cut transitions and the video intro",
-  "New intros, outros and loops for the text"
+  "Manual updated with the new effects, transitions, video intros and text animations"
  ],
  "notas_es": [
-  "Más efectos del propio CapCut en las palabras enfatizadas, las transiciones de los cortes y la entrada del video",
-  "Nuevas entradas, salidas y bucles para los textos"
+  "Manual actualizado con los nuevos efectos, transiciones, entradas del video y animaciones de texto"
  ],
- "sha256": "fd9398a7bbd0a24f1da8be530cd56cb54c83dd5f8712bd109372f9d30a4e76e2",
- "assinatura": "5fdecb933f29c0189bd6efb4616f9f4d689b0741e62272302eed5fd365584032ef674c32da7545a43ba0fe16f561c4a188c592511c5fa83ed5ef15f6f4f80905"
+ "sha256": "f682686a3c28862d1f2f44495b0657f8eceeef4446a2ed2133bf71074c3525f9",
+ "assinatura": "06aebc54b8229bf07b1da6cf47b02bcb72be869e566790b8a9e33ed70aef64d8f83a22d41ef64e0397c129bca52a969526b88746c4735c84ab61d08a8102a903"
 }
