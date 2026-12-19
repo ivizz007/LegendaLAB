@@ -1,16 +1,22 @@
 {
- "versao": "0.1.108",
- "data": "2026-12-12",
- "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.108/LegendaLab-Setup-0.1.108.exe",
+ "versao": "0.1.109",
+ "data": "2026-12-19",
+ "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.109/LegendaLab-Setup-0.1.109.exe",
  "notas": [
-  "Manual atualizado com os novos efeitos, transições, entradas do vídeo e animações de texto"
+  "Na revisão, a prévia do texto atrás da pessoa mostra a palavra na mesma posição do vídeo final",
+  "Novo botão para ajustar o volume da voz ao nível das redes ou manter o volume original",
+  "Fonte Montserrat SemiBold nas legendas"
  ],
  "notas_en": [
-  "Manual updated with the new effects, transitions, video intros and text animations"
+  "In the review, the preview of the text behind the person shows the word in the same position as the final video",
+  "New switch to bring the voice to social media loudness or keep the original volume",
+  "Montserrat SemiBold font in the captions"
  ],
  "notas_es": [
-  "Manual actualizado con los nuevos efectos, transiciones, entradas del video y animaciones de texto"
+  "En la revisión, la vista previa del texto detrás de la persona muestra la palabra en la misma posición del video final",
+  "Nuevo interruptor para llevar la voz al volumen de las redes o mantener el volumen original",
+  "Fuente Montserrat SemiBold en los subtítulos"
  ],
- "sha256": "f682686a3c28862d1f2f44495b0657f8eceeef4446a2ed2133bf71074c3525f9",
- "assinatura": "06aebc54b8229bf07b1da6cf47b02bcb72be869e566790b8a9e33ed70aef64d8f83a22d41ef64e0397c129bca52a969526b88746c4735c84ab61d08a8102a903"
+ "sha256": "b962e1dab58da899236993a9638b9cdba1f4b40b434f863ee4ca3df1282a9b40",
+ "assinatura": "a57c97777a41369ec4f53c3bf6cc9efdf8fa77c243ceefa8a156bc1434d0ab24cf83d4f34b68d02a795afdee6eac69f755c97b9c13c1d9c58dacf9c99560b102"
 }
