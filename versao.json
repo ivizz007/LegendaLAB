@@ -1,22 +1,16 @@
 {
- "versao": "0.1.109",
+ "versao": "0.1.110",
  "data": "2026-12-19",
- "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.109/LegendaLab-Setup-0.1.109.exe",
+ "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.110/LegendaLab-Setup-0.1.110.exe",
  "notas": [
-  "Na revisão, a prévia do texto atrás da pessoa mostra a palavra na mesma posição do vídeo final",
-  "Novo botão para ajustar o volume da voz ao nível das redes ou manter o volume original",
-  "Fonte Montserrat SemiBold nas legendas"
+  "Ativação pelo e-mail da compra: o programa confere a compra e ativa sozinho, sem copiar chave"
  ],
  "notas_en": [
-  "In the review, the preview of the text behind the person shows the word in the same position as the final video",
-  "New switch to bring the voice to social media loudness or keep the original volume",
-  "Montserrat SemiBold font in the captions"
+  "Activation with your purchase email: the program checks the purchase and activates on its own, no key to copy"
  ],
  "notas_es": [
-  "En la revisión, la vista previa del texto detrás de la persona muestra la palabra en la misma posición del video final",
-  "Nuevo interruptor para llevar la voz al volumen de las redes o mantener el volumen original",
-  "Fuente Montserrat SemiBold en los subtítulos"
+  "Activación con el correo de la compra: el programa verifica la compra y se activa solo, sin copiar clave"
  ],
- "sha256": "b962e1dab58da899236993a9638b9cdba1f4b40b434f863ee4ca3df1282a9b40",
- "assinatura": "a57c97777a41369ec4f53c3bf6cc9efdf8fa77c243ceefa8a156bc1434d0ab24cf83d4f34b68d02a795afdee6eac69f755c97b9c13c1d9c58dacf9c99560b102"
+ "sha256": "789020307ae16ffcbe96a3d1a666a3b2a7dc12ca85e2531e7ceade4f964f59cf",
+ "assinatura": "ec0f160887bc316b5a22f0755d357187493c3d514327b51aba1ede7f31cb8fa3908e65f1a0bd83d8ca6f7e5ef114638485c577db3a4f2c7777232e00e9050606"
 }
