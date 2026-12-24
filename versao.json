@@ -1,22 +1,19 @@
 {
- "versao": "0.1.114",
+ "versao": "0.1.115",
  "data": "2026-12-24",
- "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.114/LegendaLab-Setup-0.1.114.exe",
+ "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.115/LegendaLab-Setup-0.1.115.exe",
  "notas": [
-  "Mude a cor da legenda e do título, com a cor da sua marca se quiser",
-  "Correção: no modo Simples, clicar numa legenda volta a trocar o estilo",
+  "Tela de sons mais simples: saiu a opção Trends. Os sons de meme continuam entrando sozinhos quando combinam com o vídeo",
   "Manual atualizado"
  ],
  "notas_en": [
-  "Change the caption and title colors, with your brand color if you like",
-  "Fix: in Simple mode, clicking a caption style switches it again",
+  "Simpler sound settings: the Trends option is gone. Meme sounds still go in on their own when they suit the video",
   "Updated manual"
  ],
  "notas_es": [
-  "Cambia el color de los subtítulos y del título, con el color de tu marca si quieres",
-  "Corrección: en el modo Simple, hacer clic en un subtítulo vuelve a cambiar el estilo",
+  "Ajustes de sonido más simples: ya no está la opción Tendencias. Los sonidos de memes siguen entrando solos cuando combinan con el video",
   "Manual actualizado"
  ],
- "sha256": "9ad7a3d4c0a2bc7922c04a5139d1a3c9d03d9c581da14149e5aaebd2cf66d888",
- "assinatura": "1d682d5b5a73f4e47808b05c3edc74e8d7ab314df607144364ab0ea2d5a81ff010d45626137c02258886bf1b1c02c6efe4b0fdf80c218b79391f29942561510f"
+ "sha256": "2a281e26d8978098ed691d979be9983bc32f916ee2b134ec44a270b9fa174bde",
+ "assinatura": "053943747f0d5ae3306896713b1ae190084b38ae7f1186af327cb96af559abb868c71eeb9357dd63b3a338c9c2df04adcdc3929a4343394bbe738f6b2f0d170c"
 }
