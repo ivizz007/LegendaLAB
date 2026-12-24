@@ -1,16 +1,25 @@
 {
- "versao": "0.1.110",
- "data": "2026-12-19",
- "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.110/LegendaLab-Setup-0.1.110.exe",
+ "versao": "0.1.113",
+ "data": "2026-12-23",
+ "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.113/LegendaLab-Setup-0.1.113.exe",
  "notas": [
-  "Ativação pelo e-mail da compra: o programa confere a compra e ativa sozinho, sem copiar chave"
+  "Modo Simples: três passos para quem está começando, com ajuste do tamanho da legenda e do título",
+  "Três títulos novos: Número gigante, Palavra riscada e Marca-texto",
+  "Lista de estilos mais enxuta, sem os repetidos e os difíceis de ler",
+  "Manual atualizado"
  ],
  "notas_en": [
-  "Activation with your purchase email: the program checks the purchase and activates on its own, no key to copy"
+  "Simple mode: three steps for anyone starting out, with caption and title size controls",
+  "Three new titles: Giant number, Crossed-out word and Highlighter",
+  "A shorter style list, without the repeated and hard-to-read ones",
+  "Updated manual"
  ],
  "notas_es": [
-  "Activación con el correo de la compra: el programa verifica la compra y se activa solo, sin copiar clave"
+  "Modo Simple: tres pasos para quien está empezando, con ajuste del tamaño de los subtítulos y del título",
+  "Tres títulos nuevos: Número gigante, Palabra tachada y Resaltador",
+  "Lista de estilos más corta, sin los repetidos ni los difíciles de leer",
+  "Manual actualizado"
  ],
- "sha256": "789020307ae16ffcbe96a3d1a666a3b2a7dc12ca85e2531e7ceade4f964f59cf",
- "assinatura": "ec0f160887bc316b5a22f0755d357187493c3d514327b51aba1ede7f31cb8fa3908e65f1a0bd83d8ca6f7e5ef114638485c577db3a4f2c7777232e00e9050606"
+ "sha256": "018a07de5f2536f0969a292a50b3f3949978669a132c9ab126f4617cefb235da",
+ "assinatura": "538bfb9ba7cc73c2ed9d6bb3d7de359224413d0cb8b43b2bd4ac6b124eb48b4f2600088475f93ea0a19c1a94f39968f731f414029fb05a8aa8a5e7171e765a02"
 }
