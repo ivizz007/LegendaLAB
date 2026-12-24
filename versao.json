@@ -1,25 +1,22 @@
 {
- "versao": "0.1.113",
- "data": "2026-12-23",
- "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.113/LegendaLab-Setup-0.1.113.exe",
+ "versao": "0.1.114",
+ "data": "2026-12-24",
+ "link": "https://github.com/ivizz007/LegendaLAB/releases/download/v0.1.114/LegendaLab-Setup-0.1.114.exe",
  "notas": [
-  "Modo Simples: três passos para quem está começando, com ajuste do tamanho da legenda e do título",
-  "Três títulos novos: Número gigante, Palavra riscada e Marca-texto",
-  "Lista de estilos mais enxuta, sem os repetidos e os difíceis de ler",
+  "Mude a cor da legenda e do título, com a cor da sua marca se quiser",
+  "Correção: no modo Simples, clicar numa legenda volta a trocar o estilo",
   "Manual atualizado"
  ],
  "notas_en": [
-  "Simple mode: three steps for anyone starting out, with caption and title size controls",
-  "Three new titles: Giant number, Crossed-out word and Highlighter",
-  "A shorter style list, without the repeated and hard-to-read ones",
+  "Change the caption and title colors, with your brand color if you like",
+  "Fix: in Simple mode, clicking a caption style switches it again",
   "Updated manual"
  ],
  "notas_es": [
-  "Modo Simple: tres pasos para quien está empezando, con ajuste del tamaño de los subtítulos y del título",
-  "Tres títulos nuevos: Número gigante, Palabra tachada y Resaltador",
-  "Lista de estilos más corta, sin los repetidos ni los difíciles de leer",
+  "Cambia el color de los subtítulos y del título, con el color de tu marca si quieres",
+  "Corrección: en el modo Simple, hacer clic en un subtítulo vuelve a cambiar el estilo",
   "Manual actualizado"
  ],
- "sha256": "018a07de5f2536f0969a292a50b3f3949978669a132c9ab126f4617cefb235da",
- "assinatura": "538bfb9ba7cc73c2ed9d6bb3d7de359224413d0cb8b43b2bd4ac6b124eb48b4f2600088475f93ea0a19c1a94f39968f731f414029fb05a8aa8a5e7171e765a02"
+ "sha256": "9ad7a3d4c0a2bc7922c04a5139d1a3c9d03d9c581da14149e5aaebd2cf66d888",
+ "assinatura": "1d682d5b5a73f4e47808b05c3edc74e8d7ab314df607144364ab0ea2d5a81ff010d45626137c02258886bf1b1c02c6efe4b0fdf80c218b79391f29942561510f"
 }
